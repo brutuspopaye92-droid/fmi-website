@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sparkling-scene-7f01.bustonifikri415.workers.dev/sitemap.xml
